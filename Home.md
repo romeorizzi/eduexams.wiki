@@ -1,8 +1,8 @@
 # Index:
-- [Introduction](https://github.com/romeorizzi/eduexams/wiki/_new#introduction)
-- [Requirements](https://github.com/romeorizzi/eduexams/wiki/_new#requirements)
-- [Installation](https://github.com/romeorizzi/eduexams/wiki/_new#installation)
-- [Idea](https://github.com/romeorizzi/eduexams/wiki/_new#idea)
+- [Introduction](https://github.com/romeorizzi/eduexams/wiki/#introduction)
+- [Requirements](https://github.com/romeorizzi/eduexams/wiki/#requirements)
+- [Installation](https://github.com/romeorizzi/eduexams/wiki/#installation)
+
 
 ## Introduction
 The main idea that guided this project is the automatic and dynamic creation of exercises to be submitted to students to improve and facilitate their knowledge of the subject.
