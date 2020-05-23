@@ -33,6 +33,7 @@ The goal is to transform a classic paper exercise into a spreadsheet, thus incre
         pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install
 
     Extension enable:
+
         - ipysheet/extension
         - Hide input
         - jupyter-js-widgets/extension
