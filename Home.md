@@ -30,7 +30,7 @@ The goal is to transform a classic paper exercise into a spreadsheet, thus incre
     ### Extensions
     Installation:
 
-        pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install
+        pip install jupyter_contrib_nbextensions && jupyter contrib nbextension install --user
 
     Extension enable:
 
